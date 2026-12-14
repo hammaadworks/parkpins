@@ -1,15 +1,15 @@
 import {useRef, useState} from 'react';
 import {createPortal} from 'react-dom';
 import {Loader2, Megaphone, Pencil, Plus, Trash2, X} from 'lucide-react';
-import {Button} from '@wayontop/ui/components/ui/button';
-import {Card, CardContent, CardHeader, CardTitle} from '@wayontop/ui/components/ui/card';
-import {Input} from '@wayontop/ui/components/ui/input';
-import {Label} from '@wayontop/ui/components/ui/label';
-import {Checkbox} from '@wayontop/ui/components/ui/checkbox';
-import {ScrollArea} from '@wayontop/ui/components/ui/scroll-area';
+import {Button} from '@parkpins/ui/components/ui/button';
+import {Card, CardContent, CardHeader, CardTitle} from '@parkpins/ui/components/ui/card';
+import {Input} from '@parkpins/ui/components/ui/input';
+import {Label} from '@parkpins/ui/components/ui/label';
+import {Checkbox} from '@parkpins/ui/components/ui/checkbox';
+import {ScrollArea} from '@parkpins/ui/components/ui/scroll-area';
 import {toast} from 'sonner';
-import type {GraphData, Sponsor, SponsorZone} from '@wayontop/ui/lib/types';
-import {supabase} from '@wayontop/ui/lib/supabase';
+import type {GraphData, Sponsor, SponsorZone} from '@parkpins/ui/lib/types';
+import {supabase} from '@parkpins/ui/lib/supabase';
 
 interface SponsorManagerProps {
     data: GraphData;

@@ -1,6 +1,6 @@
 import React from 'react';
 import { ChevronLeft, Lock } from 'lucide-react';
-import type { Stamp } from '@wayontop/ui/lib/types';
+import type { Stamp } from '@parkpins/ui/lib/types';
 import { Gamification } from '../lib/gamification';
 
 interface StampCollectionProps {

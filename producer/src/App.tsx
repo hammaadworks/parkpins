@@ -4,7 +4,7 @@ import type {Venue} from './hooks/useVenues';
 import {useVenues} from './hooks/useVenues';
 import {VenueSelector} from './components/VenueSelector';
 import {MapEditor} from './components/MapEditor';
-import {PermissionGate} from '@wayontop/ui/components/PermissionGate';
+import {PermissionGate} from '@parkpins/ui/components/PermissionGate';
 
 function MainApp() {
     const {venues, loadingVenues, createVenue, updateVenue, deleteVenue} = useVenues();

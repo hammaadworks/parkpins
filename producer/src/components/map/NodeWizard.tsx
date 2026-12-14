@@ -1,13 +1,13 @@
 import {useState} from 'react';
 import {Camera, Trash2, X, ChevronRight, ChevronLeft, MapPin} from 'lucide-react';
-import {Button} from '@wayontop/ui/components/ui/button';
-import {Card, CardContent, CardHeader, CardTitle} from '@wayontop/ui/components/ui/card';
-import {Input} from '@wayontop/ui/components/ui/input';
-import {Switch} from '@wayontop/ui/components/ui/switch';
-import {BaseModal} from '@wayontop/ui/components/BaseModal';
+import {Button} from '@parkpins/ui/components/ui/button';
+import {Card, CardContent, CardHeader, CardTitle} from '@parkpins/ui/components/ui/card';
+import {Input} from '@parkpins/ui/components/ui/input';
+import {Switch} from '@parkpins/ui/components/ui/switch';
+import {BaseModal} from '@parkpins/ui/components/BaseModal';
 import {toast} from 'sonner';
-import {supabase} from '@wayontop/ui/lib/supabase';
-import type {GraphNode, NodeCategory, LocalizedText, MapEvent} from '@wayontop/ui/lib/types';
+import {supabase} from '@parkpins/ui/lib/supabase';
+import type {GraphNode, NodeCategory, LocalizedText, MapEvent} from '@parkpins/ui/lib/types';
 import * as LucideIcons from 'lucide-react';
 
 interface NodeWizardProps {

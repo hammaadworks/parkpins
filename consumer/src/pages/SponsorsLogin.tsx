@@ -1,8 +1,8 @@
 import { useState } from 'react';
 import { useNavigate, Link } from 'react-router-dom';
-import { supabase } from '@wayontop/ui/lib/supabase';
-import { Button } from '@wayontop/ui/components/ui/button';
-import { Input } from '@wayontop/ui/components/ui/input';
+import { supabase } from '@parkpins/ui/lib/supabase';
+import { Button } from '@parkpins/ui/components/ui/button';
+import { Input } from '@parkpins/ui/components/ui/input';
 import { Navigation, AlertCircle } from 'lucide-react';
 
 export default function SponsorsLogin() {
@@ -28,7 +28,7 @@ export default function SponsorsLogin() {
       setError(signInError?.message || 'Invalid email or password');
       setLoading(false);
     } else {
-      localStorage.setItem('wayontop_sponsor_id', data.id);
+      localStorage.setItem('parkpins_sponsor_id', data.id);
       navigate('/sponsors/dashboard');
     }
   };

@@ -1,6 +1,6 @@
-# wayon.top Map Style Guidelines
+# ParkPins Map Style Guidelines
 
-This document outlines the standard architecture and best practices for configuring MapLibre GL JS maps across all wayon.top properties (both Consumer applications and Producer internal tools). 
+This document outlines the standard architecture and best practices for configuring MapLibre GL JS maps across all ParkPins properties (both Consumer applications and Producer internal tools). 
 
 By adhering to these conventions, we ensure our maps are highly performant, easily debuggable, and aesthetically consistent (premium, polished, and tailored to make our UI elements pop).
 
@@ -15,7 +15,7 @@ We always use Mapbox Style Specification **v8**. Every map style object must inc
   version: 8,
   name: "Lalbagh Satellite", // Always provide a human-readable name
   metadata: {
-    app: "wayon.top Consumer",
+    app: "ParkPins Consumer",
     theme: "satellite"
   },
   sources: { ... },

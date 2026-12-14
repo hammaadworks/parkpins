@@ -12,10 +12,10 @@
 A mobile-web AR wayfinding app for the 240-acre Lalbagh Botanical Garden. Visitors open a link in their phone browser (
 no app install), point their camera, and see a directional arrow guiding them to a chosen point of interest (POI) via
 the shortest walkable path. Monetized through zone-based local business sponsorships. Basically an explore app companion
-for Lalbagh (and other venues of wayon.top).
+for Lalbagh (and other venues of ParkPins).
 
 This is also the first deployment of a reusable internal-mapping methodology intended to become the foundation of a
-future company, **wayon.top**, providing indoor/venue wayfinding for other locations (malls, Wonderla, Cubbon Park,
+future company, **ParkPins**, providing indoor/venue wayfinding for other locations (malls, Wonderla, Cubbon Park,
 etc.).
 
 ### Inspirations & References
@@ -34,7 +34,7 @@ etc.).
 - Fully anonymous, no login/signup friction
 - Sponsor monetization live from day one (Goal: Onboard 20 sponsors with 5K investment each or hit 100K monetary target
   via manual 'jugaad' workflows for now)
-- Path data collection process documented as a reusable SOP for wayon.top
+- Path data collection process documented as a reusable SOP for ParkPins
 
 ## 3. Non-Goals (explicitly out of scope for this build)
 
@@ -49,14 +49,14 @@ etc.).
 
 Two decoupled systems, connected only by a shared JSON data format:
 
-**A. Producer (internal mapping tool)** — used only by wayon.top core team before launch, to generate the path graph and
+**A. Producer (internal mapping tool)** — used only by ParkPins core team before launch, to generate the path graph and
 POI/sponsor data. It includes full management capabilities to successfully onboard sponsors to specific zones or
 location radii, including the ability to instantly update or delete sponsor details and asset creatives.
 
 **B. Consumer (public AR navigator)** — what visitors use. Loads the graph JSON, renders the camera-based AR overlay,
 computes routes client-side.
 
-This split is deliberate: venue #2 under wayon.top may need a completely different producer workflow (e.g., indoor
+This split is deliberate: venue #2 under ParkPins may need a completely different producer workflow (e.g., indoor
 beacon-based instead of GPS-based) while reusing the same consumer app shell.
 
 ---
@@ -95,7 +95,7 @@ beacon-based instead of GPS-based) while reusing the same consumer app shell.
 
 ### Pragmatic shortcuts (single-venue jugaad — intentional, not laziness)
 
-Since this is one venue with a handful of sponsors, don't build infrastructure sized for wayon.top yet — that
+Since this is one venue with a handful of sponsors, don't build infrastructure sized for ParkPins yet — that
 generalization is a deliberate v2 refactor once the model is proven, not a day-1 requirement:
 
 - **Sponsor Management via Supabase UI / Basic Producer Admin**, avoiding heavy CMS development but still providing full
@@ -436,7 +436,7 @@ existing database state:
 - **Sponsor modal must be tap-to-open only** — never auto-play, to protect the walking-navigation UX that's the actual
   product.
 
-## 10. Field Mapping & Admin SOP (reusable for wayon.top)
+## 10. Field Mapping & Admin SOP (reusable for ParkPins)
 
 1. Load satellite base layer of the venue in the producer tool.
 2. Walk each path segment with GPS breadcrumb logging active; tag POIs/junctions by name as you pass them. Walk each

@@ -1,7 +1,7 @@
 # De-Spaghettifying the Node Taxonomy (Architecture Proposal)
 
 ## The Current State: "The Spaghetti"
-Currently, the WayOnTop graph relies on a fragile mixture of hardcoded `NodeType` enums (`poi`, `facility`, `gate`, `track`) and loose string arrays (`tags: ['garbage', 'toilet']`) to figure out what a node is, how to display it, and how to search for it.
+Currently, the ParkPins graph relies on a fragile mixture of hardcoded `NodeType` enums (`poi`, `facility`, `gate`, `track`) and loose string arrays (`tags: ['garbage', 'toilet']`) to figure out what a node is, how to display it, and how to search for it.
 
 **Why this is dangerous (The Spaghetti):**
 1. **Hardcoded Monolith:** Adding a new utility type requires developer intervention.
@@ -138,7 +138,7 @@ When a user opens the search bar, the UI dynamically reacts to the node's DB mod
 Stamps (`base_type: 'stamp'`) are highly specialized nodes used to drive foot traffic. To build curiosity, the Consumer app implements a strict **"UI Masking Layer" (Fog of War)** that hides the stamp's true identity, lore, and high-res images until the user physically discovers it in the real world.
 
 ### State Management & Progression
-Because the Consumer app operates frictionlessly without forced logins, discovery state is stored directly in the browser's `localStorage` as an array of collected numeric IDs (`wayontop_collected_stamps_v2`). On first run after the migration, numeric IDs from the legacy key are normalized into v2. Legacy non-numeric IDs cannot refer to the normalized node records and are intentionally not carried forward. This allows a user to close the app, go home, and **resume their collection journey** the next time they visit the park, completely seamlessly.
+Because the Consumer app operates frictionlessly without forced logins, discovery state is stored directly in the browser's `localStorage` as an array of collected numeric IDs (`parkpins_collected_stamps_v2`). On first run after the migration, numeric IDs from the legacy key are normalized into v2. Legacy non-numeric IDs cannot refer to the normalized node records and are intentionally not carried forward. This allows a user to close the app, go home, and **resume their collection journey** the next time they visit the park, completely seamlessly.
 
 ### UX Behavior Across the App
 The UI dynamically masks stamp data if its ID is missing from local storage.

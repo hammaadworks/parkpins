@@ -1,5 +1,5 @@
 import * as React from "react";
-import {cn} from "@wayontop/ui/lib/utils";
+import {cn} from "@parkpins/ui/lib/utils";
 
 export interface ConsumerToastProps extends React.HTMLAttributes<HTMLDivElement> {
     message: string;

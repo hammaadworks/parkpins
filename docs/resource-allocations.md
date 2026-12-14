@@ -4,7 +4,7 @@ With 5 AI Agents available and a 3-day build window, development must happen in 
 
 ## Global Project Setup (Day 1 - First 2 Hours)
 **All agents sync on this foundation before splitting:**
-1. **GitHub Repository:** Setup `wayontop-lalbagh` monorepo (or separate folders for `consumer` and `producer`).
+1. **GitHub Repository:** Setup `parkpins-lalbagh` monorepo (or separate folders for `consumer` and `producer`).
 2. **Supabase Project:** ✅ (COMPLETED) Spin up project, get `URL` and `ANON_KEY`.
 3. **Vite + React Setup:** Initialize the frontend consumer app with Tailwind + shadcn/ui.
 4. **Vite Setup:** Initialize the producer app.

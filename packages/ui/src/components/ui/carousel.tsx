@@ -3,8 +3,8 @@ import useEmblaCarousel, {
   type UseEmblaCarouselType,
 } from "embla-carousel-react"
 
-import { cn } from "@wayontop/ui/lib/utils"
-import { Button } from "@wayontop/ui/components/ui/button"
+import { cn } from "@parkpins/ui/lib/utils"
+import { Button } from "@parkpins/ui/components/ui/button"
 import { ChevronLeftIcon, ChevronRightIcon } from "lucide-react"
 
 type CarouselApi = UseEmblaCarouselType[1]

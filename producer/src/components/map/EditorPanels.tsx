@@ -1,10 +1,10 @@
 import {useState} from 'react';
 import {Camera, CircleSmall, DoorClosed, Gem, HeartHandshake, MapPin, Route, Trash2, X} from 'lucide-react';
-import {Button} from '@wayontop/ui/components/ui/button';
-import {Card, CardContent, CardHeader, CardTitle} from '@wayontop/ui/components/ui/card';
-import {Input} from '@wayontop/ui/components/ui/input';
-import {Switch} from '@wayontop/ui/components/ui/switch';
-import {BaseModal} from '@wayontop/ui/components/BaseModal';
+import {Button} from '@parkpins/ui/components/ui/button';
+import {Card, CardContent, CardHeader, CardTitle} from '@parkpins/ui/components/ui/card';
+import {Input} from '@parkpins/ui/components/ui/input';
+import {Switch} from '@parkpins/ui/components/ui/switch';
+import {BaseModal} from '@parkpins/ui/components/BaseModal';
 import {NodeWizard} from './NodeWizard';
 
 interface EditorPanelsProps {
@@ -21,11 +21,11 @@ interface EditorPanelsProps {
     setTestingStamp: (node: any) => void;
     testRoutePath?: { path: any[]; totalDistance: number } | null;
     setTestRoutePath?: (path: any) => void;
-    events: import('@wayontop/ui/lib/types').MapEvent[];
+    events: import('@parkpins/ui/lib/types').MapEvent[];
     selectedTrace?: any;
     setSelectedTrace?: (val: any) => void;
     deleteTrace?: (index: number) => void;
-    categories: import('@wayontop/ui/lib/types').NodeCategory[];
+    categories: import('@parkpins/ui/lib/types').NodeCategory[];
 }
 
 export function EditorPanels({

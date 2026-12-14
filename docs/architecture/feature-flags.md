@@ -1,6 +1,6 @@
 # Feature Flags & Remote Config
 
-WayOnTop uses a database-driven Remote Config system to toggle features instantly without requiring code deployments. This is particularly useful for temporary promotional features (like the Mall showcase venue switcher) or gradually rolling out new UI elements.
+ParkPins uses a database-driven Remote Config system to toggle features instantly without requiring code deployments. This is particularly useful for temporary promotional features (like the Mall showcase venue switcher) or gradually rolling out new UI elements.
 
 ## How It Works
 On boot, the Consumer app (`consumer/src/App.tsx`) fires a lightweight query to the `global_settings` table in Supabase. These flags are parsed and merged into a React state called `remoteFeatureFlags`. Components then react dynamically to these flags.

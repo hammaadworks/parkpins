@@ -1,12 +1,12 @@
 import { useState, useEffect, useRef } from 'react';
 import { useNavigate, Link } from 'react-router-dom';
-import { supabase } from '@wayontop/ui/lib/supabase';
-import { Button } from '@wayontop/ui/components/ui/button';
-import { Input } from '@wayontop/ui/components/ui/input';
-import { Card } from '@wayontop/ui/components/ui/card';
+import { supabase } from '@parkpins/ui/lib/supabase';
+import { Button } from '@parkpins/ui/components/ui/button';
+import { Input } from '@parkpins/ui/components/ui/input';
+import { Card } from '@parkpins/ui/components/ui/card';
 import { Navigation, LogOut, BarChart3, Save, AlertCircle, CheckCircle2, HelpCircle, Locate } from 'lucide-react';
 import { ReportModal } from '../components/ReportModal';
-import type { GraphData } from '@wayontop/ui/lib/types';
+import type { GraphData } from '@parkpins/ui/lib/types';
 
 import Map, { Layer, Source, Marker } from 'react-map-gl/maplibre';
 import { setWorkerUrl } from 'maplibre-gl';
@@ -39,7 +39,7 @@ export default function SponsorsDashboard() {
 
   useEffect(() => {
     const loadDashboard = async () => {
-      const sponsorId = localStorage.getItem('wayontop_sponsor_id');
+      const sponsorId = localStorage.getItem('parkpins_sponsor_id');
       
       if (!sponsorId) {
         navigate('/sponsors/login');
@@ -133,7 +133,7 @@ export default function SponsorsDashboard() {
   };
 
   const handleLogout = async () => {
-    localStorage.removeItem('wayontop_sponsor_id');
+    localStorage.removeItem('parkpins_sponsor_id');
     navigate('/sponsors/login');
   };
 

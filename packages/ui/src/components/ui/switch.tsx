@@ -1,6 +1,6 @@
 import { Switch as SwitchPrimitive } from "@base-ui/react/switch"
 
-import { cn } from "@wayontop/ui/lib/utils"
+import { cn } from "@parkpins/ui/lib/utils"
 
 function Switch({
   className,

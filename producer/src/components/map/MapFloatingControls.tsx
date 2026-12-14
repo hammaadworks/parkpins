@@ -1,6 +1,6 @@
 import {useState, useEffect} from 'react';
 import {LocateFixed, Pencil, Play, Redo2, Square, Undo2, MousePointer2, MousePointerClick, ArrowRight, Eraser} from 'lucide-react';
-import {Button} from '@wayontop/ui/components/ui/button';
+import {Button} from '@parkpins/ui/components/ui/button';
 import {toast} from 'sonner';
 
 interface MapFloatingControlsProps {

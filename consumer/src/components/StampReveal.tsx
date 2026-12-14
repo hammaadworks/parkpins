@@ -1,6 +1,6 @@
 import React, {useEffect, useRef, useState} from 'react';
 import {Gem, Share2, X} from 'lucide-react';
-import type {Stamp} from '@wayontop/ui/lib/types';
+import type {Stamp} from '@parkpins/ui/lib/types';
 import {ViralSharing} from '../lib/sharing';
 import {useTranslation} from 'react-i18next';
 

@@ -13,10 +13,10 @@ import {
 import {SponsorMarquee} from './SponsorMarquee';
 import {createPortal} from 'react-dom';
 
-import type {GraphData, GraphNode} from '@wayontop/ui/lib/types';
-import {GlobalNodeSearch} from '@wayontop/ui/components/GlobalNodeSearch';
+import type {GraphData, GraphNode} from '@parkpins/ui/lib/types';
+import {GlobalNodeSearch} from '@parkpins/ui/components/GlobalNodeSearch';
 import {Analytics} from '../lib/analytics';
-import {ConsumerToast} from '@wayontop/ui/components/ui/ConsumerToast';
+import {ConsumerToast} from '@parkpins/ui/components/ui/ConsumerToast';
 
 interface ConsumerBottomProps {
     graph: GraphData | null;

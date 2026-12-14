@@ -87,14 +87,6 @@ export interface SponsorZone {
     radius_m: number;
 }
 
-export interface DefaultAd {
-    id: string;
-    name: string;
-    creative_asset?: string;
-    tagline?: string;
-    logo_asset?: string;
-}
-
 export interface GraphData {
     nodes: GraphNode[];
     edges: GraphEdge[];
@@ -102,7 +94,7 @@ export interface GraphData {
     events: MapEvent[];
     sponsorZones: SponsorZone[];
     sponsors: Sponsor[];
-    defaultAds?: DefaultAd[];
+    defaultAds?: Sponsor[]; // sponsors rows with is_default_ad, kept apart from zone sponsors
     rawTraces?: { lat: number; lng: number }[][];
 }
 

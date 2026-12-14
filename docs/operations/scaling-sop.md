@@ -1,6 +1,6 @@
 # Viral Migration & Scaling SOP
 
-This document outlines the emergency procedures for scaling the Lalbagh AR Navigator (WayOnTop) in the event of unexpected viral traffic that threatens to exhaust the Supabase Free Tier limits (specifically the 50GB storage bandwidth egress limit).
+This document outlines the emergency procedures for scaling the Lalbagh AR Navigator (ParkPins) in the event of unexpected viral traffic that threatens to exhaust the Supabase Free Tier limits (specifically the 50GB storage bandwidth egress limit).
 
 ## Scenario 1: The Zero-Downtime Upgrade / Project Transfer (Highly Recommended)
 

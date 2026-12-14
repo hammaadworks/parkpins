@@ -1,6 +1,6 @@
-# WayOnTop Brand Design System
+# ParkPins Brand Design System
 
-This document outlines the official brand style and design system for all WayOnTop applications, including the Consumer and Producer apps.
+This document outlines the official brand style and design system for all ParkPins applications, including the Consumer and Producer apps.
 
 **CRITICAL DIRECTIVE**: All future UI/UX development MUST follow this brand style. No exceptions. Both Consumer and Producer applications must feel like they were built by the same team, sharing the same premium aesthetic.
 
@@ -13,8 +13,8 @@ Our design philosophy is anchored in a concept we call **"Prismatic Zen"** (heav
 - **Rounding**: Soft, approachable corners. Large border radii on main cards (`rounded-2xl`, `rounded-3xl`, `rounded-[32px]`), pill-shaped buttons (`rounded-full`).
 
 ## 2. Design Tokens & Components (`packages/ui`)
-All design tokens and `shadcn/ui` components are strictly centralized in the `@wayontop/ui` package to ensure 100% consistency across the monorepo.
-- **Component Imports:** Always import components from the shared package: `import { Card } from '@wayontop/ui/components/ui/card'`.
+All design tokens and `shadcn/ui` components are strictly centralized in the `@parkpins/ui` package to ensure 100% consistency across the monorepo.
+- **Component Imports:** Always import components from the shared package: `import { Card } from '@parkpins/ui/components/ui/card'`.
 - **Custom Shared Components:** Foundational UI like `PermissionGate.tsx` are also centralized here.
 
 ### Brand Identity (Logo & Favicon)
@@ -22,7 +22,7 @@ All design tokens and `shadcn/ui` components are strictly centralized in the `@w
 - **Favicon:** Hosted directly at `consumer/public/favicon.svg` and `producer/public/favicon.svg`. These are automatically loaded by the `index.html` files.
 - **React Component:** A reusable `<Logo />` component is available in the shared UI package for use in navbars, splash screens, or empty states.
   ```tsx
-  import { Logo } from '@wayontop/ui/components/icons/Logo'
+  import { Logo } from '@parkpins/ui/components/icons/Logo'
   
   // Usage
   <Logo className="w-8 h-8 drop-shadow-md" />
@@ -71,6 +71,6 @@ Instead of blocky navbars, we use floating, detached HUD elements (Heads Up Disp
 When building new features:
 1. **Never use standard opaque white backgrounds** (`bg-white` or `bg-slate-50`) for main containers.
 2. **Never use generic blue** (`blue-500`) for primary buttons. Use the established Emerald green.
-3. **Always use `@wayontop/ui/src/styles/shared.css`**.
+3. **Always use `@parkpins/ui/src/styles/shared.css`**.
 4. **Ensure perfectly smooth mobile responsiveness**. Hardcoded pixel widths are discouraged; use flexbox, max-widths, and relative units.
 5. **No compromises on performance**. Glassmorphism can be heavy; ensure we use `transform-gpu` and optimize react re-renders where necessary.

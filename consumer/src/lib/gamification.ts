@@ -1,6 +1,6 @@
 import {Analytics} from './analytics';
 
-const STAMPS_KEY = 'wayontop_collected_stamps';
+const STAMPS_KEY = 'parkpins_collected_stamps';
 
 export const Gamification = {
     getCollectedStamps: (): number[] => {

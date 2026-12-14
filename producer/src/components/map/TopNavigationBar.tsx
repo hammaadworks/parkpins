@@ -1,5 +1,5 @@
 import {Combine, Layers, Camera, Link} from 'lucide-react';
-import {Popover, PopoverContent, PopoverTrigger} from '@wayontop/ui/components/ui/popover';
+import {Popover, PopoverContent, PopoverTrigger} from '@parkpins/ui/components/ui/popover';
 
 interface TopNavigationBarProps {
     venueKey: string;

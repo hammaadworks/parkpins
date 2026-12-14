@@ -1,5 +1,5 @@
 import {X, Sparkles} from 'lucide-react';
-import type {Stamp} from '@wayontop/ui/lib/types';
+import type {Stamp} from '@parkpins/ui/lib/types';
 import {useTranslation} from 'react-i18next';
 
 interface StampModalProps {

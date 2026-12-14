@@ -151,7 +151,7 @@ function getBrowser() {
 const getCachedState = (): GateState | null => {
     if (typeof window === 'undefined') return null;
     try {
-        const cached = sessionStorage.getItem('wayontop_permissions');
+        const cached = sessionStorage.getItem('parkpins_permissions');
         if (cached) return JSON.parse(cached) as GateState;
     } catch {}
     return null;
@@ -160,7 +160,7 @@ const getCachedState = (): GateState | null => {
 const saveCachedState = (state: GateState) => {
     if (typeof window === 'undefined') return;
     try {
-        sessionStorage.setItem('wayontop_permissions', JSON.stringify(state));
+        sessionStorage.setItem('parkpins_permissions', JSON.stringify(state));
     } catch {}
 };
 

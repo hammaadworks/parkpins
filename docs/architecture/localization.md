@@ -1,6 +1,6 @@
 # Adding or Updating a Language
 
-WayOnTop relies on a `jsonb`-based localization architecture. This makes adding a new language (e.g., Spanish `"es"`) highly scalable because it doesn't require complex SQL schema migrations for new columns.
+ParkPins relies on a `jsonb`-based localization architecture. This makes adding a new language (e.g., Spanish `"es"`) highly scalable because it doesn't require complex SQL schema migrations for new columns.
 
 To add a new language to the platform, follow this checklist across the monorepo:
 

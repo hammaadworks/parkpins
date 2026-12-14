@@ -5,15 +5,15 @@ import {useTranslation} from 'react-i18next';
 import html2canvas from 'html2canvas';
 import {ARView} from './components/ARView';
 import {MapView} from './components/MapView';
-import {Sheet, SheetContent, SheetTitle, SheetTrigger} from '@wayontop/ui/components/ui/sheet';
-import {Select, SelectContent, SelectItem, SelectTrigger, SelectValue} from '@wayontop/ui/components/ui/select';
-import {Button} from '@wayontop/ui/components/ui/button';
-import {supabase, fetchAllPages} from '@wayontop/ui/lib/supabase';
-import {getNextRouteCoordinate, getRouteCoordinateSegments, pointToLineSegment, distanceInMeters} from '@wayontop/ui/lib/routing';
-import { calculateRoute } from '@wayontop/ui/lib/routingClient';
-import { getNodeName, getNodeDescription } from '@wayontop/ui/lib/utils';
+import {Sheet, SheetContent, SheetTitle, SheetTrigger} from '@parkpins/ui/components/ui/sheet';
+import {Select, SelectContent, SelectItem, SelectTrigger, SelectValue} from '@parkpins/ui/components/ui/select';
+import {Button} from '@parkpins/ui/components/ui/button';
+import {supabase, fetchAllPages} from '@parkpins/ui/lib/supabase';
+import {getNextRouteCoordinate, getRouteCoordinateSegments, pointToLineSegment, distanceInMeters} from '@parkpins/ui/lib/routing';
+import { calculateRoute } from '@parkpins/ui/lib/routingClient';
+import { getNodeName, getNodeDescription } from '@parkpins/ui/lib/utils';
 import {useLocation} from './hooks/useLocation';
-import {PermissionGate} from '@wayontop/ui/components/PermissionGate';
+import {PermissionGate} from '@parkpins/ui/components/PermissionGate';
 import {InAppBrowserBlocker} from './components/InAppBrowserBlocker';
 import {ConsumerBottom} from './components/ConsumerBottom';
 import {RouteSummary} from './components/RouteSummary';
@@ -24,7 +24,7 @@ import {ViralSharing} from './lib/sharing';
 import {FEATURE_FLAGS} from './lib/featureFlags';
 import {Gamification} from './lib/gamification';
 import {NavigationSheet} from './components/NavigationSheet';
-import type {GraphData, GraphNode, Stamp} from '@wayontop/ui/lib/types';
+import type {GraphData, GraphNode, Stamp} from '@parkpins/ui/lib/types';
 import {INITIAL_VENUE, LAST_VENUE_STORAGE_KEY, OFFLINE_GRAPH_STORAGE_KEY} from './lib/constants';
 import {Analytics} from './lib/analytics';
 import {SplashScreen} from './components/SplashScreen';
@@ -205,12 +205,19 @@ function MainApp({venueKey, handleVenueChange, availableVenues, prefetchedGraph,
         return dist;
     }, [activeRoute, routeCoordinates, location]);
 
-    const [isRerouting, setIsRerouting] = useState(false);
-    const abortRef = useRef<AbortController | null>(null);
+    // In-flight reroute. A ref, not state: changing it must not re-run the effect below,
+    // or its cleanup aborts the request it just started and rerouting stays stuck.
+    const rerouteRef = useRef<AbortController | null>(null);
+
+    // Abort an in-flight reroute only when the destination changes or on unmount.
+    useEffect(() => () => {
+        rerouteRef.current?.abort();
+        rerouteRef.current = null;
+    }, [targetNode?.id]);
 
     // Auto-Reroute Engine: Monitor Cross-Track Error
     useEffect(() => {
-        if (!activeRoute || !graph || !location || !targetNode || isRerouting) return;
+        if (!activeRoute || !graph || !location || !targetNode || rerouteRef.current) return;
         
         const distToCenter = Math.hypot(location.lat - 12.9500, location.lng - 77.5850);
         const IS_OUT_OF_BOUNDS = distToCenter > 0.02; // Roughly 2km
@@ -232,33 +239,21 @@ function MainApp({venueKey, handleVenueChange, availableVenues, prefetchedGraph,
             console.log(`[Auto-Reroute] User is ${nearestDist.toFixed(1)}m off route. Recalculating...`);
             Analytics.logEvent('reroute_triggered', { distance_off_route: nearestDist, target_node_id: targetNode.id });
             
-            setIsRerouting(true);
-            
             const controller = new AbortController();
-            abortRef.current = controller;
-            
+            rerouteRef.current = controller;
+
             calculateRoute({ graph, targetId: targetNode.id, lat: location.lat, lng: location.lng, signal: controller.signal })
                 .then(route => {
-                    setIsRerouting(false);
-                    setActiveRoute(route);
-                    abortRef.current = null;
+                    if (!controller.signal.aborted) setActiveRoute(route);
                 })
                 .catch(error => {
-                    if (error.name !== 'AbortError') {
-                        setIsRerouting(false);
-                        abortRef.current = null;
-                    }
+                    if (error.name !== 'AbortError') console.warn('[Auto-Reroute] failed', error);
+                })
+                .finally(() => {
+                    if (rerouteRef.current === controller) rerouteRef.current = null;
                 });
-
         }
-        
-        return () => {
-            if (abortRef.current) {
-                abortRef.current.abort();
-                abortRef.current = null;
-            }
-        };
-    }, [location, activeRoute, graph, targetNode, isRerouting, routeCoordinates]);
+    }, [location, activeRoute, graph, targetNode, routeCoordinates]);
 
     return (
         <InAppBrowserBlocker>

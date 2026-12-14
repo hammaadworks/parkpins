@@ -13,7 +13,7 @@
     "strict": true,
     "paths": {
       "@/*": ["./src/*"],
-      "@wayontop/ui/*": ["./src/*"]
+      "@parkpins/ui/*": ["./src/*"]
     }
   },
   "include": ["src"]

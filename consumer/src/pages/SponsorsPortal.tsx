@@ -1,10 +1,10 @@
 import { useState, useEffect, useRef } from 'react';
 import { Navigation, Target, LineChart, MapPin, ArrowRight, Plus, Maximize, Minimize, Locate } from 'lucide-react';
 import { Link, useNavigate } from 'react-router-dom';
-import { Button } from '@wayontop/ui/components/ui/button';
+import { Button } from '@parkpins/ui/components/ui/button';
 
-import { supabase } from '@wayontop/ui/lib/supabase';
-import type { GraphData } from '@wayontop/ui/lib/types';
+import { supabase } from '@parkpins/ui/lib/supabase';
+import type { GraphData } from '@parkpins/ui/lib/types';
 import Map, { Layer, Source, Marker } from 'react-map-gl/maplibre';
 import { setWorkerUrl } from 'maplibre-gl';
 import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url';

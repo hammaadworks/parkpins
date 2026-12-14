@@ -1,8 +1,8 @@
 import { X, Navigation, Sparkles, Eye } from 'lucide-react';
-import type { GraphNode } from '@wayontop/ui/lib/types';
+import type { GraphNode } from '@parkpins/ui/lib/types';
 import { useTranslation } from 'react-i18next';
-import { Button } from '@wayontop/ui/components/ui/button';
-import { Badge } from '@wayontop/ui/components/ui/badge';
+import { Button } from '@parkpins/ui/components/ui/button';
+import { Badge } from '@parkpins/ui/components/ui/badge';
 import { Gamification } from '../lib/gamification';
 import { useState } from 'react';
 
@@ -12,7 +12,7 @@ interface POICardProps {
   onNavigate: () => void;
 }
 
-import { getNodeName, getNodeDescription } from '@wayontop/ui/lib/utils';
+import { getNodeName, getNodeDescription } from '@parkpins/ui/lib/utils';
 
 export function POICard({ poi, onClose, onNavigate }: POICardProps) {
   const { t, i18n } = useTranslation();

@@ -1,12 +1,12 @@
 import {useState} from 'react';
 import {LocateFixed, MapPin, Pencil, Plus, Trash2} from 'lucide-react';
-import {Button} from '@wayontop/ui/components/ui/button';
-import {Card, CardContent, CardDescription, CardHeader, CardTitle} from '@wayontop/ui/components/ui/card';
-import {Input} from '@wayontop/ui/components/ui/input';
-import {Label} from '@wayontop/ui/components/ui/label';
-import {BaseModal} from '@wayontop/ui/components/BaseModal';
+import {Button} from '@parkpins/ui/components/ui/button';
+import {Card, CardContent, CardDescription, CardHeader, CardTitle} from '@parkpins/ui/components/ui/card';
+import {Input} from '@parkpins/ui/components/ui/input';
+import {Label} from '@parkpins/ui/components/ui/label';
+import {BaseModal} from '@parkpins/ui/components/BaseModal';
 import {toast} from 'sonner';
-import {supabase} from '@wayontop/ui/lib/supabase';
+import {supabase} from '@parkpins/ui/lib/supabase';
 import type {Venue} from '../hooks/useVenues';
 
 interface VenueSelectorProps {

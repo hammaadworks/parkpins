@@ -9,10 +9,10 @@ import * as turf from '@turf/turf';
 import type * as GeoJSON from 'geojson';
 import {toast} from 'sonner';
 import {AlertTriangle, Crosshair, DoorClosed, Gem, HeartHandshake, Check} from 'lucide-react';
-import {BaseModal} from '@wayontop/ui/components/BaseModal';
+import {BaseModal} from '@parkpins/ui/components/BaseModal';
 
-import {MapNodeMarker} from '@wayontop/ui/components/MapNodeMarker';
-import {ProducerToast} from '@wayontop/ui/components/ui/ProducerToast.tsx';
+import {MapNodeMarker} from '@parkpins/ui/components/MapNodeMarker';
+import {ProducerToast} from '@parkpins/ui/components/ui/ProducerToast.tsx';
 
 import {CameraView} from './CameraView';
 import {TopNavigationBar} from './map/TopNavigationBar';
@@ -20,16 +20,16 @@ import {MapFloatingControls} from './map/MapFloatingControls';
 import {PiPCamera} from './PiPCamera';
 import {MapBottomBar} from './map/MapBottomBar';
 import {EditorPanels} from './map/EditorPanels';
-import {distanceInMeters, findShortestPath} from '@wayontop/ui/lib/routing';
-import {type GraphEdge, type GraphNode} from '@wayontop/ui/lib/types';
+import {distanceInMeters, findShortestPath} from '@parkpins/ui/lib/routing';
+import {type GraphEdge, type GraphNode} from '@parkpins/ui/lib/types';
 import type {Venue} from '../hooks/useVenues';
 import {useGraph} from '../hooks/useGraph';
 import {useGeolocation} from '../hooks/useGeolocation';
 import {useMapEditorState} from '../hooks/useMapEditorState';
 import {MapPin} from 'lucide-react';
-import {SponsorReelsModal} from '@wayontop/ui/components/SponsorReelsModal';
-import {PRODUCER_MAP_ZOOM_TIERS} from '@wayontop/ui/lib/constants';
-import {useMarkerCollision} from '@wayontop/ui/hooks/useMarkerCollision';
+import {SponsorReelsModal} from '@parkpins/ui/components/SponsorReelsModal';
+import {PRODUCER_MAP_ZOOM_TIERS} from '@parkpins/ui/lib/constants';
+import {useMarkerCollision} from '@parkpins/ui/hooks/useMarkerCollision';
 
 const SATELLITE_STYLE: any = {
     version: 8,

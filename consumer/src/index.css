@@ -1,4 +1,4 @@
-@import "@wayontop/ui/styles/shared.css";
+@import "@parkpins/ui/styles/shared.css";
 @source "../../packages/ui/src";
 
 body.permission-gate-active .hide-on-permission {

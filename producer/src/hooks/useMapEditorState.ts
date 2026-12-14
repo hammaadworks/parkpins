@@ -1,5 +1,5 @@
 import {useState} from 'react';
-import type {GraphEdge, GraphNode} from '@wayontop/ui/lib/types';
+import type {GraphEdge, GraphNode} from '@parkpins/ui/lib/types';
 
 export function useMapEditorState() {
     const [mode, setMode] = useState<'view' | 'add_node' | 'add_edge' | 'test_route' | 'merge_nodes' | 'erase' | 'auto_link'>('view');

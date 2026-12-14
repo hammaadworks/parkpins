@@ -1,9 +1,9 @@
 import {AlertCircle, ArrowRight, Check, Loader2, Lock, MapPin, Save, Unlock, WifiOff, Eraser, Link} from 'lucide-react';
-import type {GraphEdge, GraphNode} from '@wayontop/ui/lib/types';
-import {Button} from '@wayontop/ui/components/ui/button';
+import type {GraphEdge, GraphNode} from '@parkpins/ui/lib/types';
+import {Button} from '@parkpins/ui/components/ui/button';
 import {SponsorManager} from '../SponsorManager';
 import {CategoryManager} from '../CategoryManager';
-import {ProducerToast} from '@wayontop/ui/components/ui/ProducerToast.tsx';
+import {ProducerToast} from '@parkpins/ui/components/ui/ProducerToast.tsx';
 
 interface MapBottomBarProps {
     mode: 'view' | 'add_node' | 'add_edge' | 'test_route' | 'merge_nodes' | 'erase' | 'auto_link';

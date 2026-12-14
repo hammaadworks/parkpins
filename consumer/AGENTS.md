@@ -6,10 +6,10 @@ The Consumer App is a frictionless mobile-web AR wayfinding app for venues like 
 ## Core Rules for AI Agents
 
 ### 1. Absolute UX/UI Perfection
-You **MUST** adhere to the root Design System (`../docs/design-system.md`). The app must feel like Disney-level magic.
+You **MUST** adhere to the root Design System (`../docs/design/design-system.md`). The app must feel like Disney-level magic.
 - Implement micro-animations, bouncy entrances, and frosted glass panels.
 - Strictly mobile-first. Optimize for one-handed thumb reach.
-- Use the shared design tokens from `@wayontop/ui/styles/shared.css`.
+- Use the shared design tokens from `@parkpins/ui/styles/shared.css`.
 
 ### 2. Hardware APIs & Fallbacks
 - **Critical:** You are dealing with volatile browser APIs (`getUserMedia`, `Geolocation`, `DeviceOrientationEvent`).
@@ -20,12 +20,12 @@ You **MUST** adhere to the root Design System (`../docs/design-system.md`). The 
 
 ### 3. Documentation Maintenance
 - You **MUST** update the `docs/` folder for any changes to state machines, routing logic, or AR rendering layers.
-- Always check `../docs/lalbagh-navigator-prd.md` before altering core features to ensure alignment with business and monetization goals.
+- Always check `../docs/product/lalbagh-prd.md` before altering core features to ensure alignment with business and monetization goals.
 
 ### 4. Workflow & Tooling
 - **Skills & MCP Servers**: You **MUST** actively use your available MCP servers and skills to build features efficiently. Rely on the `shadcn` server for UI generation and strictly adhere to its documentation.
-- **Installing New UI Components (CRITICAL)**: If you need a new component, you must step out of the consumer app. Run `cd ../packages/ui && npx shadcn-ui@latest add <component>`. Then import it via `@wayontop/ui`.
-- **Business Logic & Types**: Core data types, Supabase clients, and algorithms (like routing) reside in `@wayontop/ui/lib/*`. Do not duplicate logic locally if it can be shared.
+- **Installing New UI Components (CRITICAL)**: If you need a new component, you must step out of the consumer app. Run `cd ../packages/ui && npx shadcn-ui@latest add <component>`. Then import it via `@parkpins/ui`.
+- **Business Logic & Types**: Core data types, Supabase clients, and algorithms (like routing) reside in `@parkpins/ui/lib/*`. Do not duplicate logic locally if it can be shared.
 - **Best Practices**: You represent the core product. Never take shortcuts. Always write high-performance, strictly-typed, and robust code.
 
 ### 5. Ultimate Pro UI/UX

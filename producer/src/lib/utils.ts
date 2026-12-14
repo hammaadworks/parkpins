@@ -1,2 +1,2 @@
-export * from "@wayontop/ui/lib/utils";
-export { cn } from "@wayontop/ui/lib/utils";
+export * from "@parkpins/ui/lib/utils";
+export { cn } from "@parkpins/ui/lib/utils";

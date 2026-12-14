@@ -1,10 +1,10 @@
 import React from 'react';
 import {Check, Gem, Navigation, Share2, X} from 'lucide-react';
-import {CameraFeed} from '@wayontop/ui/components/CameraFeed';
+import {CameraFeed} from '@parkpins/ui/components/CameraFeed';
 import {useCompass} from '../hooks/useCompass';
 import type {LocationData} from '../hooks/useLocation';
-import {distanceInMeters, getBearing} from '@wayontop/ui/lib/routing';
-import type {GraphNode, Stamp} from '@wayontop/ui/lib/types';
+import {distanceInMeters, getBearing} from '@parkpins/ui/lib/routing';
+import type {GraphNode, Stamp} from '@parkpins/ui/lib/types';
 import {Gamification} from '../lib/gamification';
 import {ViralSharing} from '../lib/sharing';
 import {useTranslation} from 'react-i18next';

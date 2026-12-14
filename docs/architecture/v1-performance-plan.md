@@ -1,4 +1,4 @@
-# WayOnTop V1 Architecture & Performance Upgrade Plan
+# ParkPins V1 Architecture & Performance Upgrade Plan
 
 **Purpose:** This document serves as the onboarding master plan for all developers. It outlines the architectural upgrades, performance optimizations, and UX taxonomy rules designed to make the Consumer and Producer apps run at 60 FPS offline.
 
@@ -25,7 +25,7 @@
 * **The Fix:** We are migrating to a 3-table Supabase schema (`events`, `node_categories`, `nodes`). All frontend graph rendering strictly adheres to 6 base types.
 
 ### [DONE] 4. Global Node Search Component (COMPLETED 08-18)
-* **Status Note:** `<GlobalNodeSearch />` is built, placed in `@wayontop/ui`, and integrated cleanly into the Consumer app. It includes debouncing, dynamic helper text, and gamification masking.
+* **Status Note:** `<GlobalNodeSearch />` is built, placed in `@parkpins/ui`, and integrated cleanly into the Consumer app. It includes debouncing, dynamic helper text, and gamification masking.
 * **The Problem:** Producer and Consumer apps writing duplicate search logic leads to UI drift, and searching across languages is broken.
 * **The Fix:** A shared `<GlobalNodeSearch />` component.
 

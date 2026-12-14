@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { X, Send, AlertTriangle, Mail, MessageCircle, Check } from 'lucide-react';
-import { Button } from '@wayontop/ui/components/ui/button';
-import { Input } from '@wayontop/ui/components/ui/input';
+import { Button } from '@parkpins/ui/components/ui/button';
+import { Input } from '@parkpins/ui/components/ui/input';
 import { sendLarkMessage } from '../lib/lark';
 import confetti from 'canvas-confetti';
 
@@ -43,7 +43,7 @@ export function ReportModal({ onClose, defaultIssueType = 'bug', fixedIssueType 
     
     setIsSubmitting(true);
     const message = `**Issue Type:** ${issueType}\n**Contact:** ${contact}\n**Description:**\n${description}`;
-    const success = await sendLarkMessage(message, "New WayOnTop Report");
+    const success = await sendLarkMessage(message, "New ParkPins Report");
     setIsSubmitting(false);
     
     if (success) {

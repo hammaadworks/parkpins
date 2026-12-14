@@ -1,7 +1,7 @@
 import {useState} from 'react';
 import {Check, Gem, X} from 'lucide-react';
-import {Button} from '@wayontop/ui/components/ui/button';
-import {CameraFeed} from '@wayontop/ui/components/CameraFeed';
+import {Button} from '@parkpins/ui/components/ui/button';
+import {CameraFeed} from '@parkpins/ui/components/CameraFeed';
 
 export function CameraView({stampName, onClose}: { stampName: string; onClose: () => void }) {
     const [captured, setCaptured] = useState(false);

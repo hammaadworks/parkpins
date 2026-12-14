@@ -1,4 +1,4 @@
-# 📱 WayOnTop Consumer
+# 📱 ParkPins Consumer
 
 The **Consumer App** is a frictionless, mobile-web AR navigator. Visitors to venues like Lalbagh Botanical Garden open a link in their phone's browser, point their camera, and are guided by a magical AR arrow to their destination.
 
@@ -11,6 +11,6 @@ The **Consumer App** is a frictionless, mobile-web AR navigator. Visitors to ven
 
 ## 🛠️ Tech Stack
 - **React + Vite (PWA)**
-- **Tailwind CSS + shadcn/ui** (Glassmorphism design system via `@wayontop/ui`)
+- **Tailwind CSS + shadcn/ui** (Glassmorphism design system via `@parkpins/ui`)
 - **Geolocation & DeviceOrientation APIs**
 - **MapLibre GL JS** (for the 2D map toggle)

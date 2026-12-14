@@ -241,7 +241,7 @@ export function RouteSummary({
                                 className="text-[42px] font-bold text-white leading-none tracking-tighter drop-shadow-lg">{distKm}
                                 <span className="text-xl text-white/80">KM</span></span>
                                         <span
-                                            className="text-white/70 text-xs font-semibold tracking-widest uppercase mt-1 drop-shadow-md">WayOnTop</span>
+                                            className="text-white/70 text-xs font-semibold tracking-widest uppercase mt-1 drop-shadow-md">ParkPins</span>
                                     </div>
 
                                     {/* Watermark Top Right */}

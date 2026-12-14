@@ -4,16 +4,16 @@ import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url';
 import 'maplibre-gl/dist/maplibre-gl.css';
 import {useEffect, useMemo, useRef, useState} from 'react';
 import type * as GeoJSON from 'geojson';
-import type {GraphData, GraphNode, Stamp} from '@wayontop/ui/lib/types';
+import type {GraphData, GraphNode, Stamp} from '@parkpins/ui/lib/types';
 import type {LocationData} from '../hooks/useLocation';
 import {Gamification} from '../lib/gamification';
-import {findNearestEdgePoint, getRouteCoordinateSegments, distanceInMeters, getEdgeGeometryForDirection} from '@wayontop/ui/lib/routing';
-import {MapNodeMarker} from '@wayontop/ui/components/MapNodeMarker';
-import {useMarkerCollision} from '@wayontop/ui/hooks/useMarkerCollision';
-import {CONSUMER_MAP_ZOOM_TIERS as MAP_ZOOM_TIERS, LALBAGH_GEOFENCE_RADIUS_METERS} from '@wayontop/ui/lib/constants';
+import {findNearestEdgePoint, getRouteCoordinateSegments, distanceInMeters, getEdgeGeometryForDirection} from '@parkpins/ui/lib/routing';
+import {MapNodeMarker} from '@parkpins/ui/components/MapNodeMarker';
+import {useMarkerCollision} from '@parkpins/ui/hooks/useMarkerCollision';
+import {CONSUMER_MAP_ZOOM_TIERS as MAP_ZOOM_TIERS, LALBAGH_GEOFENCE_RADIUS_METERS} from '@parkpins/ui/lib/constants';
 import {LocateFixed} from 'lucide-react';
 import {useTranslation} from 'react-i18next';
-import {getNodeName} from '@wayontop/ui/lib/utils';
+import {getNodeName} from '@parkpins/ui/lib/utils';
 
 setWorkerUrl(workerUrl);
 
@@ -33,7 +33,7 @@ type MapViewProps = Readonly<{
 const animatedStyle: any = {
     version: 8,
     name: "Lalbagh Map",
-    metadata: {app: "wayon.top Consumer", theme: "animated"},
+    metadata: {app: "ParkPins Consumer", theme: "animated"},
     sources: {
         'osm': {
             type: 'raster',
@@ -63,7 +63,7 @@ const animatedStyle: any = {
 const satelliteStyle: any = {
     version: 8,
     name: "Lalbagh Satellite",
-    metadata: {app: "wayon.top Consumer", theme: "satellite"},
+    metadata: {app: "ParkPins Consumer", theme: "satellite"},
     sources: {
         'satellite': {
             type: 'raster',

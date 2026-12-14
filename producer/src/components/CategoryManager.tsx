@@ -1,15 +1,15 @@
 import {useState} from 'react';
 import {createPortal} from 'react-dom';
 import {Loader2, Plus, Pencil, Trash2, X, Tags} from 'lucide-react';
-import {Button} from '@wayontop/ui/components/ui/button';
-import {Card, CardContent, CardHeader, CardTitle} from '@wayontop/ui/components/ui/card';
-import {Input} from '@wayontop/ui/components/ui/input';
-import {Label} from '@wayontop/ui/components/ui/label';
-import {ScrollArea} from '@wayontop/ui/components/ui/scroll-area';
-import {Switch} from '@wayontop/ui/components/ui/switch';
+import {Button} from '@parkpins/ui/components/ui/button';
+import {Card, CardContent, CardHeader, CardTitle} from '@parkpins/ui/components/ui/card';
+import {Input} from '@parkpins/ui/components/ui/input';
+import {Label} from '@parkpins/ui/components/ui/label';
+import {ScrollArea} from '@parkpins/ui/components/ui/scroll-area';
+import {Switch} from '@parkpins/ui/components/ui/switch';
 import {toast} from 'sonner';
-import type {GraphData, NodeCategory, NodeBaseType, MapEvent} from '@wayontop/ui/lib/types';
-import {supabase} from '@wayontop/ui/lib/supabase';
+import type {GraphData, NodeCategory, NodeBaseType, MapEvent} from '@parkpins/ui/lib/types';
+import {supabase} from '@parkpins/ui/lib/supabase';
 
 interface CategoryManagerProps {
     data: GraphData;

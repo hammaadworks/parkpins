@@ -35,3 +35,8 @@ supabase/.temp/
 tsconfig.tsbuildinfo
 plans/ig_sample.MP4
 */shots/
+# Task briefs and logs (local only, see tasks/README.md)
+tasks/
+# Pricing and offer drafts: local only, repo is public
+docs/business/private/
+graphify-out/

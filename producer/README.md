@@ -1,6 +1,6 @@
-# 🗺️ WayOnTop Producer
+# 🗺️ ParkPins Producer
 
-The **Producer App** is the internal command center for the WayOnTop platform. It is the admin-facing tool used to map physical venues, configure gamification, and manage sponsor campaigns.
+The **Producer App** is the internal command center for the ParkPins platform. It is the admin-facing tool used to map physical venues, configure gamification, and manage sponsor campaigns.
 
 ## ✨ Core Capabilities
 - **Venue Mapping:** Visual MapLibre GL JS interface to plot nodes (POIs, gates, junctions) and connect walkable edges. This generates the A* routing graph used by the Consumer app.
@@ -10,5 +10,5 @@ The **Producer App** is the internal command center for the WayOnTop platform. I
 ## 🛠️ Tech Stack
 - **React + Vite**
 - **MapLibre GL JS** (for high-performance vector map editing)
-- **Tailwind CSS + shadcn/ui** (Premium Dark Mode UI via the shared `@wayontop/ui` package)
+- **Tailwind CSS + shadcn/ui** (Premium Dark Mode UI via the shared `@parkpins/ui` package)
 - **Supabase** (Direct DB mutations)

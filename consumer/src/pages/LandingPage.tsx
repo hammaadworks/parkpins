@@ -1,7 +1,7 @@
 import { ArrowRight, MapPin, Sparkles, Navigation, LineChart, Mail } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import { Button } from '@wayontop/ui/components/ui/button';
-import { Card } from '@wayontop/ui/components/ui/card';
+import { Button } from '@parkpins/ui/components/ui/button';
+import { Card } from '@parkpins/ui/components/ui/card';
 
 export default function LandingPage() {
   return (
@@ -13,7 +13,7 @@ export default function LandingPage() {
             <div className="w-8 h-8 rounded-xl bg-gradient-to-br from-emerald-400 to-emerald-600 flex items-center justify-center">
               <Navigation className="w-5 h-5 text-black fill-black" />
             </div>
-            <span className="font-bold text-xl tracking-tight">WayOnTop</span>
+            <span className="font-bold text-xl tracking-tight">ParkPins</span>
           </div>
           <div className="hidden md:flex items-center gap-8 text-sm font-medium text-white/70">
             <button type="button" onClick={() => document.getElementById('venues')?.scrollIntoView({ behavior: 'smooth' })} className="hover:text-emerald-400 transition-colors">Venues</button>
@@ -100,7 +100,7 @@ export default function LandingPage() {
           <h2 className="text-3xl md:text-5xl font-bold">Why We Built This</h2>
           <p className="text-xl text-white/60 leading-relaxed text-left md:text-center">
             Have you ever opened Google Maps inside a massive park, only to see a useless blue dot surrounded by green nothingness? We did too. <br/><br/>
-            <strong>WayOnTop</strong> bridges the gap between digital utility and physical reality. By leveraging the sensors already in your pocket, we map complex offline venues into intuitive, heads-up AR experiences that feel like magic.
+            <strong>ParkPins</strong> bridges the gap between digital utility and physical reality. By leveraging the sensors already in your pocket, we map complex offline venues into intuitive, heads-up AR experiences that feel like magic.
           </p>
         </div>
       </section>
@@ -112,7 +112,7 @@ export default function LandingPage() {
             <div className="space-y-8">
               <h2 className="text-4xl font-bold">Sponsor a Zone. <br/>Own the Footfall.</h2>
               <p className="text-lg text-white/60 leading-relaxed">
-                Traditional billboards don't tell you who looked at them. WayOnTop’s AR platform creates digital, hyper-local geofenced sponsor zones within physical venues.
+                Traditional billboards don't tell you who looked at them. ParkPins’s AR platform creates digital, hyper-local geofenced sponsor zones within physical venues.
               </p>
               <ul className="space-y-4">
                 <li className="flex items-center gap-3 text-white/80">
@@ -175,12 +175,12 @@ export default function LandingPage() {
         <div className="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
           <div className="flex items-center gap-2">
             <Navigation className="w-5 h-5 text-emerald-500 fill-emerald-500" />
-            <span className="font-bold text-lg">wayon.top</span>
+            <span className="font-bold text-lg">ParkPins</span>
           </div>
           <div className="flex items-center gap-4 text-sm text-white/50">
-            <a href="mailto:hello@wayon.top" className="flex items-center gap-2 hover:text-white transition-colors">
+            <a href="mailto:hello@parkpins.in" className="flex items-center gap-2 hover:text-white transition-colors">
               <Mail className="w-4 h-4" />
-              hello@wayon.top
+              hello@parkpins.in
             </a>
             <span>•</span>
             <a href="tel:+918310428923" className="hover:text-white transition-colors">

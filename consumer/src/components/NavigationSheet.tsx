@@ -1,16 +1,16 @@
 import React, {useState, useMemo, useEffect} from 'react';
-import {Input} from '@wayontop/ui/components/ui/input';
-import {Button} from '@wayontop/ui/components/ui/button';
+import {Input} from '@parkpins/ui/components/ui/input';
+import {Button} from '@parkpins/ui/components/ui/button';
 import {MapPin, X, ArrowDownUp, Navigation, LocateFixed} from 'lucide-react';
 import {useTranslation} from 'react-i18next';
 import Fuse from 'fuse.js';
-import type {GraphData, GraphNode} from '@wayontop/ui/lib/types';
-import {getPOIStyle} from '@wayontop/ui/lib/poiStyles';
-import { calculateRoute } from '@wayontop/ui/lib/routingClient';
-import { distanceInMeters } from '@wayontop/ui/lib/routing';
+import type {GraphData, GraphNode} from '@parkpins/ui/lib/types';
+import {getPOIStyle} from '@parkpins/ui/lib/poiStyles';
+import { calculateRoute } from '@parkpins/ui/lib/routingClient';
+import { distanceInMeters } from '@parkpins/ui/lib/routing';
 import { Gamification } from '../lib/gamification';
-import { NodeSearchResultItem } from '@wayontop/ui/components/NodeSearchResultItem';
-import { getNodeName } from '@wayontop/ui/lib/utils';
+import { NodeSearchResultItem } from '@parkpins/ui/components/NodeSearchResultItem';
+import { getNodeName } from '@parkpins/ui/lib/utils';
 
 interface NavigationSheetProps {
     isOpen: boolean;

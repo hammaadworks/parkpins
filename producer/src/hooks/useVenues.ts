@@ -1,5 +1,5 @@
 import {useCallback, useEffect, useState} from 'react';
-import {supabase} from '@wayontop/ui/lib/supabase';
+import {supabase} from '@parkpins/ui/lib/supabase';
 import {toast} from 'sonner';
 
 export interface Venue {

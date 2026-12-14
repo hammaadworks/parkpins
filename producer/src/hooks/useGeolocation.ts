@@ -1,6 +1,6 @@
 import {useEffect, useRef, useState} from 'react';
-import type {GraphData, GraphNode} from '@wayontop/ui/lib/types';
-import {distanceInMeters} from '@wayontop/ui/lib/routing';
+import type {GraphData, GraphNode} from '@parkpins/ui/lib/types';
+import {distanceInMeters} from '@parkpins/ui/lib/routing';
 
 export function useGeolocation(
     recording: boolean,

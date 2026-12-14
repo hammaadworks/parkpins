@@ -22,7 +22,7 @@ importers:
       '@turf/turf':
         specifier: ^7.4.0
         version: 7.4.0
-      '@wayontop/ui':
+      '@parkpins/ui':
         specifier: workspace:*
         version: link:../packages/ui
       canvas-confetti:
@@ -213,7 +213,7 @@ importers:
       '@turf/turf':
         specifier: ^7.3.5
         version: 7.4.0
-      '@wayontop/ui':
+      '@parkpins/ui':
         specifier: workspace:*
         version: link:../packages/ui
       class-variance-authority:

@@ -1,7 +1,7 @@
 import {useEffect, useState, useMemo} from 'react';
-import type {GraphData, SponsorZone, Sponsor, GraphNode} from '@wayontop/ui/lib/types';
-import {distanceInMeters} from '@wayontop/ui/lib/routing';
-import {SponsorReelsModal} from '@wayontop/ui/components/SponsorReelsModal';
+import type {GraphData, SponsorZone, Sponsor, GraphNode} from '@parkpins/ui/lib/types';
+import {distanceInMeters} from '@parkpins/ui/lib/routing';
+import {SponsorReelsModal} from '@parkpins/ui/components/SponsorReelsModal';
 import {Analytics} from '../lib/analytics';
 
 interface SponsorMarqueeProps {
@@ -81,7 +81,7 @@ export function SponsorMarquee({
     }, []);
 
     // Construct the slides.
-    const defaultAds = useMemo(() => (graph?.sponsors || []).filter(s => s.is_default_ad), [graph?.sponsors]);
+    const defaultAds = useMemo(() => graph?.defaultAds || [], [graph?.defaultAds]);
 
     const currentZoneSponsors = useMemo(() => {
         if (!currentZone) return [];

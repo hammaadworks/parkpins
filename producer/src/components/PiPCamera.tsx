@@ -1,6 +1,6 @@
 import {useEffect, useRef, useState} from 'react';
 import {Minimize2, RefreshCw} from 'lucide-react';
-import {Button} from '@wayontop/ui/components/ui/button';
+import {Button} from '@parkpins/ui/components/ui/button';
 
 export function PiPCamera({isVisible = true}: { isVisible?: boolean }) {
     const videoRef = useRef<HTMLVideoElement>(null);

@@ -1,8 +1,8 @@
 import {useEffect, useState, useRef} from 'react';
 import {createPortal} from 'react-dom';
-import type {Sponsor} from '@wayontop/ui/lib/types';
+import type {Sponsor} from '@parkpins/ui/lib/types';
 import {X, Volume2, VolumeX} from 'lucide-react';
-import {supabase} from '@wayontop/ui/lib/supabase';
+import {supabase} from '@parkpins/ui/lib/supabase';
 
 interface SponsorReelsModalProps {
     isOpen: boolean;

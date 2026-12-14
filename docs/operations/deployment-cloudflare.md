@@ -1,6 +1,6 @@
 # Cloudflare Pages Deployment & Domain Architecture
 
-This document outlines the exact procedure to take the WayOnTop monorepo live using Cloudflare Pages. 
+This document outlines the exact procedure to take the ParkPins monorepo live using Cloudflare Pages. 
 
 Because we use Vite to build Single Page Applications (SPAs), we do not need to manage servers. Cloudflare Pages will host our static assets globally at the edge.
 
@@ -27,8 +27,8 @@ The system is divided into two separate Cloudflare Projects, mapped to specific 
 
 ### Step A: Deploy the Consumer App
 1. Log into your Cloudflare Dashboard and navigate to **Workers & Pages** > **Pages** > **Connect to Git**.
-2. Select your `hammaadworks/wayontop` GitHub repository.
-3. Name the project: `wayontop-consumer`.
+2. Select your `hammaadworks/parkpins` GitHub repository.
+3. Name the project: `parkpins-consumer`.
 4. Configure the Build Settings:
    - **Framework preset:** `Vite`
    - **Build command:** `npm run build:consumer` *(or `npm run build --workspace=consumer`)*
@@ -38,8 +38,8 @@ The system is divided into two separate Cloudflare Projects, mapped to specific 
 
 ### Step B: Deploy the Producer App
 1. Go back to **Workers & Pages** and click **Connect to Git** again.
-2. Select the *exact same* `wayontop` GitHub repository.
-3. Name the project: `wayontop-producer`.
+2. Select the *exact same* `parkpins` GitHub repository.
+3. Name the project: `parkpins-producer`.
 4. Configure the Build Settings:
    - **Framework preset:** `Vite`
    - **Build command:** `npm run build:producer` *(or `npm run build --workspace=producer`)*

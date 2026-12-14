@@ -1,7 +1,7 @@
 import {useCallback, useEffect, useRef, useState} from 'react';
-import {supabase} from '@wayontop/ui/lib/supabase';
+import {supabase} from '@parkpins/ui/lib/supabase';
 import {toast} from 'sonner';
-import type {GraphData} from '@wayontop/ui/lib/types';
+import type {GraphData} from '@parkpins/ui/lib/types';
 import type {Venue} from './useVenues';
 
 export type SyncState = 'idle' | 'unsaved' | 'saving' | 'saved' | 'error' | 'offline';
@@ -150,7 +150,7 @@ export function useGraph(currentVenue: Venue | null) {
             remoteTimestamp = new Date(blob.updated_at).getTime();
         }
 
-        const localRaw = localStorage.getItem(`wayontop_graph_${currentVenue.key}`);
+        const localRaw = localStorage.getItem(`parkpins_graph_${currentVenue.key}`);
         let localData: GraphData | null = null;
         let localTimestamp = 0;
 
@@ -216,7 +216,7 @@ export function useGraph(currentVenue: Venue | null) {
         } else if (remoteData) {
             finalData = remoteData;
             lastSavedData.current = JSON.stringify(remoteData);
-            localStorage.setItem(`wayontop_graph_${currentVenue.key}`, JSON.stringify({
+            localStorage.setItem(`parkpins_graph_${currentVenue.key}`, JSON.stringify({
                 data: remoteData,
                 timestamp: remoteTimestamp
             }));
@@ -253,7 +253,7 @@ export function useGraph(currentVenue: Venue | null) {
         const currentStr = JSON.stringify(data);
         if (currentStr !== lastSavedData.current) {
             setSyncState('unsaved');
-            localStorage.setItem(`wayontop_graph_${currentVenue.key}`, JSON.stringify({
+            localStorage.setItem(`parkpins_graph_${currentVenue.key}`, JSON.stringify({
                 data,
                 timestamp: Date.now()
             }));
@@ -528,7 +528,7 @@ export function useGraph(currentVenue: Venue | null) {
             const finalData = { ...data, nodes: finalNodes, edges: finalEdges, sponsorZones: updatedSponsorZones };
             
             lastSavedData.current = JSON.stringify(finalData);
-            localStorage.setItem(`wayontop_graph_${currentVenue.key}`, JSON.stringify({
+            localStorage.setItem(`parkpins_graph_${currentVenue.key}`, JSON.stringify({
                 data: finalData,
                 timestamp: Date.now()
             }));

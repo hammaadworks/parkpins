@@ -1,7 +1,7 @@
 {
-  "name": "wayontop",
+  "name": "parkpins",
   "version": "1.0.0",
-  "description": "WayOnTop AR Navigation Monorepo",
+  "description": "ParkPins AR Navigation Monorepo",
   "main": "index.js",
   "private": true,
   "type": "module",
@@ -9,15 +9,15 @@
     "doc": "docs"
   },
   "scripts": {
-    "dev:consumer": "npm run dev --workspace=consumer",
-    "dev:producer": "npm run dev --workspace=producer",
-    "build:consumer": "npm run build --workspace=consumer",
-    "build:producer": "npm run build --workspace=producer",
-    "lint": "npm run lint --workspaces"
+    "dev:consumer": "pnpm --filter @parkpins/consumer dev",
+    "dev:producer": "pnpm --filter @parkpins/producer dev",
+    "build:consumer": "pnpm --filter @parkpins/consumer build",
+    "build:producer": "pnpm --filter @parkpins/producer build",
+    "lint": "pnpm -r lint"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/hammaadworks/wayontop.git"
+    "url": "git+https://github.com/hammaadworks/parkpins.git"
   },
   "keywords": [
     "ar",
@@ -27,9 +27,9 @@
   "author": "Hammaad",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/hammaadworks/wayontop/issues"
+    "url": "https://github.com/hammaadworks/parkpins/issues"
   },
-  "homepage": "https://github.com/hammaadworks/wayontop#readme",
+  "homepage": "https://github.com/hammaadworks/parkpins#readme",
   "workspaces": [
     "consumer",
     "producer",

@@ -1,5 +1,5 @@
 import {getDeviceUUID} from './device';
-import {supabase} from '@wayontop/ui/lib/supabase';
+import {supabase} from '@parkpins/ui/lib/supabase';
 
 export interface AnalyticsEvent {
     device_uuid: string;
@@ -9,13 +9,13 @@ export interface AnalyticsEvent {
     timestamp: number;
 }
 
-const ANALYTICS_QUEUE_KEY = 'wayontop_analytics_queue';
+const ANALYTICS_QUEUE_KEY = 'parkpins_analytics_queue';
 let isSyncing = false;
 
 export const Analytics = {
     logEvent: (eventType: string, eventData: any = {}) => {
         const uuid = getDeviceUUID();
-        const venueKey = localStorage.getItem('wayontop_venue_key') || 'lalbagh';
+        const venueKey = localStorage.getItem('parkpins_venue_key') || 'lalbagh';
         const event: AnalyticsEvent = {
             device_uuid: uuid,
             venue_key: venueKey,
